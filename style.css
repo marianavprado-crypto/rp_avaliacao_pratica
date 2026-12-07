@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: #102A43;
+    color: rgb(255, 255, 255);
+    display: flex;
+    gap: 10rem;
+
+
+
+}
+ul{
+       display: flex;
+       gap: 5rem;
+       align-items: center;
+}
+nav{
+    display: flex;
+    color: ;
+}
