@@ -29,6 +29,8 @@ nav{
 #texto1{
     color: #F5A623;
 }
-
-.button{
+#progamacao{
+    color:  #102A43;
+    background-color:F4F6F9;
+    line-gap-override: initial;
 }
