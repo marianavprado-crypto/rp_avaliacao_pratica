@@ -18,6 +18,17 @@ nav{
     display: flex;
  
 }
-. evento{
-    
+#informacoes{
+    align-items: center;
+    display: flex;
+    flex-direction:column ;
+    background-color: #163A5F;
+    color: rgb(255, 255, 255);
+        gap: 10px;
+}
+#texto1{
+    color: #F5A623;
+}
+
+.button{
 }
