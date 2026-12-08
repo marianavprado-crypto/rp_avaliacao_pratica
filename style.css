@@ -19,7 +19,7 @@ nav{
  
 }
 #informacoes{
-    align-items: center;
+    align-items: center; 
     display: flex;
     flex-direction:column ;
     background-color: #163A5F;
@@ -33,4 +33,11 @@ nav{
     color:  #102A43;
     background-color:F4F6F9;
     line-gap-override: initial;
+}
+#cards{
+  
+    display: flex;
+    gap: 10rem;
+    background-color: #ffffff;
+    max-width:  220px;
 }
